@@ -1,0 +1,16 @@
+{
+  "$schema": "https://schemas.tauri.dev/schema.json",
+  "productName": "Multi-Account AI Desktop",
+  "version": "0.1.0",
+  "identifier": "com.multiaccount.desktop",
+  "build": {
+    "beforeBuildCommand": "npm run build",
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1420",
+    "frontendDist": "../gen/dist"
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all"
+  }
+}
